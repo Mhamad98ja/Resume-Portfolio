@@ -1,0 +1,229 @@
+
+.header{
+    background: url('../../storage/app/public/desk.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+}
+.about-me {
+    background: url('../../storage/app/public/me.png') no-repeat fixed  ;
+    background-size: cover;
+    min-height: 100vh;   /* allows it to grow if content is taller */
+}
+.resume {
+    background: url('../../storage/app/public/skills3.jpg') no-repeat   fixed;
+    background-size: cover;
+    min-height: 100vh;
+    z-index: -1;
+}
+body{
+    font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"!important;
+}
+.header {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .header .overlay {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); /* dark overlay so text is visible */
+            z-index: 0;
+        }
+        .header .content {
+
+            z-index: 1; /* keeps text above video */
+        }
+        a{
+            color: rgb(243, 244, 244)!important;
+            text-decoration: none!important;
+        }
+        .round{
+            background-color: rgb(255, 200, 0);
+            border-radius: 50%;
+        }
+        .roundedBg{
+            width: 150px;
+            height: 150px;
+        }
+
+.line {
+  display: inline-block;
+  width: 40px;
+  max-width: 20%;
+  height: 2px;
+  background: #2b43bf;
+  vertical-align: middle;
+  margin: 0 5px;
+}
+.longLine{
+    display: inline-block;
+    width: 120px;
+    height: 2px;
+    background: #2b43bf;
+    vertical-align: middle;
+    margin: 0 5px;
+}
+.styled-range {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #2b43bf, #00c6ff);
+  outline: none;
+  transition: background 0.3s;
+}
+
+/* Webkit browsers (Chrome, Safari, Edge) */
+.styled-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffc800;
+  border: 2px solid #2b43bf;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.styled-range::-webkit-slider-thumb:hover {
+  background: #ffdf5c;
+}
+
+/* Firefox */
+.styled-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffc800;
+  border: 2px solid #2b43bf;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.styled-range::-moz-range-thumb:hover {
+  background: #ffdf5c;
+}
+
+/* Firefox track */
+.styled-range::-moz-range-track {
+  background: linear-gradient(90deg, #2b43bf, #00c6ff);
+  height: 8px;
+  border-radius: 5px;
+}
+.timeline-container {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  padding-top: 50px;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: relative;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background-color: #3498db;
+  transform: translateX(-50%);
+  z-index: 0;
+}
+
+.timeline-item {
+  position: relative;
+  margin: 40px 0;
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* Number circles */
+.timeline-number {
+  width: 50px;
+  height: 50px;
+  background-color: #3498db;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.5em;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+/* Content box (all on the right side) */
+.timeline-content {
+  border-radius: 8px;
+  max-width: 40%;
+  position: relative;
+   /* always to the right */
+  text-align: left;
+  padding-left: 30px;
+}
+.timeline-item:nth-child(even) .timeline-content {
+  margin-left: auto;       /* push content to the right */
+  margin-right: 0;
+  padding-right: 30px;
+  text-align: right;
+}
+.timeline-item:nth-child(even):hover .timeline-content:hover{
+transition: transform 0.5s ease-in-out;
+transform: translateX(-20px)
+}
+.timeline-content h4 {
+  margin-top: 0;
+  color: #2065aa;
+}
+
+.timeline-content p {
+  color: #fefefe;
+}
+.timeline-content:hover{
+transition: transform 0.5s ease-in-out;
+transform: translateX(20px);
+}
+.timeline-content {
+    transition: transform 0.5s ease-in-out;
+}
+.education{
+    max-width: 250px;
+}
+
+@media (max-width: 992px) {
+  .container.d-flex {
+    flex-direction: column;
+    gap: 2rem; /* spacing between sections */
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+.scale {
+    transition: transform 0.3s ease; /* Smooth transition */
+    transform: scale(1); /* Default scale */
+}
+
+.scale:hover {
+    transform: scale(1.05); /* Scale up on hover */
+}
+ /* Contact */
+    .contact {
+      text-align: center;
+    }
+    .contact p {
+      font-size: 1.1em;
+    }
+body {
+  background-attachment: scroll; /* instead of fixed */
+}
